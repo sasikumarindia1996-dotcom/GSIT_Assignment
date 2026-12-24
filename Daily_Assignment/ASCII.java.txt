@@ -1,0 +1,23 @@
+public class program_Assignment_ASCII {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// This is the ASCII value for "A"
+		char ascii_1 = 'A';
+		int test = ascii_1;
+		System.out.println(test);
+		
+		// This is the ASCII value for "a"
+		char ascii_2 = 'a';
+		int test_2 = ascii_2;
+		System.out.println(test_2);
+		
+		// This is the ASCII value for "0"
+		char ascii_3 = '0';
+		int test_3 = ascii_3;
+		System.out.println(test_3);
+		
+		// This is the ASCII value for "@"
+		char ascii_4 = '@';
+		int test_4 = ascii_4;
+		System.out.println(test_4);
